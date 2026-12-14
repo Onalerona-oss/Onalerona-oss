@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Onalerona 👋
 
-<!--
-**Onalerona-oss/Onalerona-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student at Eduvos, Studying software engineering.
 
-Here are some ideas to get you started:
+## What I'm working with
+- java
+- Python
+- Linux
+- Microsoft Office
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me 
+- North west, South Africa
+- I speak English and setswana
+- Taekwondo black belt
+- Play soccer
+
+## Currently
+- Learning to build projects and use Git
